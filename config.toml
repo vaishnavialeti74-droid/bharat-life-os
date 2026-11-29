@@ -1,0 +1,3 @@
+[functions.india-disaster-live]
+verify_jwt = false
+entrypoint = "./functions/india-disaster-live/index.ts"
