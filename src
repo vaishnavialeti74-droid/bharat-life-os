@@ -2,3 +2,5 @@ App.tsx
 index.CSS
 main,tsx
 vite-env.d.ts
+lib
+components
