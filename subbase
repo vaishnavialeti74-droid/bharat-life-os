@@ -1,2 +1,5 @@
 config.toml
 functions-deploy-state.json
+functions
+migrations
+
